@@ -1,13 +1,12 @@
 #include <iostream>
-#include <fstream>
 #include <string>
-#include <iomanip>
 using namespace std;
 
-struct Menu {
+struct Barang {
+    int id;
     string nama;
+    int stok;
     int harga;
-    int jumlah;
 };
 
 int main() {
