@@ -4,10 +4,12 @@
 #include <iomanip>
 using namespace std;
 
-struct Menu {
+struct Barang {
+    string kode;
     string nama;
-    int harga;
-    int jumlah;
+    int stok;
+    double harga;
+    string gudang; // Diisi "Gudang A" atau "Gudang B"
 };
 
 int main() {
